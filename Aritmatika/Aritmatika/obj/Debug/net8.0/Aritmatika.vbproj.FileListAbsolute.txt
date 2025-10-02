@@ -1,0 +1,14 @@
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\bin\Debug\net8.0\Aritmatika.exe
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\bin\Debug\net8.0\Aritmatika.deps.json
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\bin\Debug\net8.0\Aritmatika.runtimeconfig.json
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\bin\Debug\net8.0\Aritmatika.dll
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\bin\Debug\net8.0\Aritmatika.pdb
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.AssemblyInfoInputs.cache
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.AssemblyInfo.vb
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.vbproj.CoreCompileInputs.cache
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.dll
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\refint\Aritmatika.dll
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.pdb
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.genruntimeconfig.cache
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\ref\Aritmatika.dll
