@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("Perkenalan"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4ba7c5cf791d8e080449ae49d0da6bdf9293c1e"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("Perkenalan"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("Perkenalan"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")> 

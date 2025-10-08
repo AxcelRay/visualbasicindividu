@@ -12,3 +12,4 @@ C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\refint
 C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.pdb
 C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.genruntimeconfig.cache
 C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\ref\Aritmatika.dll
+C:\Users\asuss\Documents\VBMandiri\Aritmatika\Aritmatika\obj\Debug\net8.0\Aritmatika.sourcelink.json

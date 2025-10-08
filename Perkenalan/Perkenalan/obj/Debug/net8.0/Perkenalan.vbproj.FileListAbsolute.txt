@@ -1,0 +1,15 @@
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\bin\Debug\net8.0\Perkenalan.exe
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\bin\Debug\net8.0\Perkenalan.deps.json
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\bin\Debug\net8.0\Perkenalan.runtimeconfig.json
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\bin\Debug\net8.0\Perkenalan.dll
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\bin\Debug\net8.0\Perkenalan.pdb
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.AssemblyInfoInputs.cache
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.AssemblyInfo.vb
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.vbproj.CoreCompileInputs.cache
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.sourcelink.json
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.dll
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\refint\Perkenalan.dll
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.pdb
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\Perkenalan.genruntimeconfig.cache
+C:\Users\asuss\Documents\VBMandiri\Perkenalan\Perkenalan\obj\Debug\net8.0\ref\Perkenalan.dll
